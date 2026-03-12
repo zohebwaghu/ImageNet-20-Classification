@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+
+# Dataset & large files (not tracked in git)
+course_files_export/
+calibration_images/
+calibration_data/
+files imp/
+
+# Model artifacts (too large for git)
+*.pth
+*.onnx
+*.onnx.data
+*.mxq

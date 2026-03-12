@@ -1,0 +1,9 @@
+# Lab 1 — training notebook & ONNX export (run on your machine)
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0,<2
+Pillow>=9.0.0
+onnxruntime>=1.14.0
+
+# Note: qubee and maccel are for NPU Docker environment (step_2, step_3);
+# install those only inside the lab's Docker image.
